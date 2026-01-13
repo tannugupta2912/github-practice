@@ -1,0 +1,3 @@
+my name is tannu.
+I am learning Github.
+This is my first practice file.
